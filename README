@@ -1,0 +1,4 @@
+This is a project to display and graph realtime data from 
+an ESP32's analog inputs on a GUI using Python.
+
+MIT License

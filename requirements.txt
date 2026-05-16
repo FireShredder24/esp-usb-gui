@@ -1,0 +1,4 @@
+pyserial
+vpython
+setuptools==81.0.0
+
