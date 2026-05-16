@@ -39,8 +39,8 @@ while True:
 			while True:
 					# Reads, converts to string and strips trailing spaces
 					raw = ser.readline()
-					print(raw)
 					line = raw.decode('utf-8').rstrip()
+					print(line)
 					# print to console for saving later
 					# Split into list of strings (the words)
 					words = line.split(",")

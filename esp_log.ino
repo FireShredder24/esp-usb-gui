@@ -1,11 +1,11 @@
 // data logging for sugar motor test stand
-int pinPT = 12;
+int pinPT = 34;
 int pinLC = 13;
 int pinLED = 2;
-int vref = 1100; // This is the internal ADC reference voltage of the ESP32
+int vref = 3300; // This is the internal ADC reference voltage of the ESP32
 int envelope = 4095; // this is the range of the integer that you get from analogRead()
-float divider_ratio = 25.1/5.1; // this is the inverse of the voltage divider ratio used to step down for the ESP32 ADC
-int offset = 103; // this is a calibration value to correct the voltage reading
+float divider_ratio = 2; // this is the inverse of the voltage divider ratio used to step down for the ESP32 ADC
+int offset = 250; // this is a calibration value to correct the voltage reading
 
 void setup() {
   // put your setup code here, to run once:
